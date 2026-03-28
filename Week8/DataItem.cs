@@ -8,4 +8,5 @@ public long GetSize()
 {
     return Payload.Length;
 }
+
 }
